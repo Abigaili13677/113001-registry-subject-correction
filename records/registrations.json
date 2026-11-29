@@ -1,0 +1,24 @@
+[
+  {
+    "id": "enrol-a",
+    "site": "station-a",
+    "alias": "A22",
+    "course": "safety",
+    "result": "complete"
+  },
+  {
+    "id": "enrol-u",
+    "site": "station-b",
+    "alias": "B81",
+    "course": "equipment",
+    "result": "complete"
+  },
+  {
+    "id": "enrol-v",
+    "site": "station-b",
+    "alias": "B81",
+    "course": "stock-records",
+    "result": "complete",
+    "confirmed": "p7"
+  }
+]

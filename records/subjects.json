@@ -1,0 +1,24 @@
+[
+  {
+    "id": "bind-a",
+    "site": "station-a",
+    "alias": "A22",
+    "verified": "p7",
+    "at": 8
+  },
+  {
+    "id": "bind-b",
+    "site": "station-b",
+    "alias": "B81",
+    "verified": "p7",
+    "at": 9
+  },
+  {
+    "id": "dispute-b",
+    "site": "station-b",
+    "alias": "B81",
+    "registration": "enrol-u",
+    "suggested": "p9",
+    "at": 23
+  }
+]

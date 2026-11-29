@@ -1,0 +1,25 @@
+[
+  {
+    "id": "proof-old",
+    "audience": "co-op-2",
+    "release_by": "p7",
+    "registration": "enrol-u",
+    "issued_at": 18,
+    "received_at": 19
+  },
+  {
+    "id": "request-pending",
+    "audience": "co-op-3",
+    "release_by": "p7",
+    "registration": "enrol-u",
+    "requested_at": 22
+  },
+  {
+    "id": "prior-independent",
+    "audience": "co-op-2",
+    "release_by": "p7",
+    "registration": "enrol-a",
+    "issued_at": 20,
+    "received_at": 21
+  }
+]
